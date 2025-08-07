@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Convert</string> <!-- Atau nama aplikasi Anda -->
+    <string name="select_category_first">Pilih kategori terlebih dahulu</string>
+    <string name="no_units_for_category">Tidak ada unit untuk kategori ini</string>
+    <string name="invalid_input">Input tidak valid!</string>
+    <string name="select_units_prompt">Pilih unit asal dan tujuan</string>
+    <string name="conversion_factor_missing">Faktor konversi hilang</string>
+    <string name="category_data_missing">Data kategori hilang</string>
+    <string name="konverter_satuan">konverter_satuan</string>
+    <string name="kategori">kategori</string>
+    <string name="nilai">nilai</string>
+    <string name="masukkan_nilai">masukkan_nilai</string>
+    <string name="dari_unit">dari_unit</string>
+    <string name="ke_unit">ke_unit</string>
+    <string name="konversi">konversi</string>
+    <string name="hasil_konversi">hasil_konversi</string>
+    <string name="ini">ini</string>
+    <!-- Tambahkan string lain yang Anda butuhkan -->
+</resources>
